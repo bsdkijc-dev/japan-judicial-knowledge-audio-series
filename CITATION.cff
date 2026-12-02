@@ -7,7 +7,7 @@ authors:
   - family-names: Mustafa
     given-names: Cecep
     orcid: "https://orcid.org/0000-0003-0037-497X"
-    affiliation: "Indonesian Judicial College (IJC)"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 license: CC-BY-4.0
 url: "https://bsdkijc-dev.github.io/japan-judicial-knowledge-audio-series/"
 repository: "https://www.kaggle.com/datasets/judicialcollege/japan-judicial-knowledge-audio-series"
@@ -23,3 +23,14 @@ keywords:
   - legal aid
   - digital justice
   - podcast
+doi: "10.5281/zenodo.24419950"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24419950"
+    description: "Zenodo archive"
+  - type: doi
+    value: "10.34740/kaggle/dsv/22556315"
+    description: "Kaggle dataset: Japan Judicial Knowledge Audio Series"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/japan-judicial-knowledge-audio-series"
+    description: "GitHub repository"
